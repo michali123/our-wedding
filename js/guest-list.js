@@ -43,6 +43,7 @@
     ["Ester Moryosef"],
     ["Gal Zmora"],
     ["Ganit Ohana"],
+    ["Garrett DuBose"],
     ["George Ziugzda", "Debbie Ziugzda"],
     ["Hadar Moryosef"],
     ["Haim Solomon"],
@@ -120,7 +121,7 @@
   // First names that match regardless of whatever last name is typed —
   // either because no last name is on file for them, or (margaliet) the
   // last name on file is unusual/hard to spell and shouldn't block her.
-  var FIRST_NAME_ONLY = ["elias", "harry", "margaliet", "mohamad", "polanco"];
+  var FIRST_NAME_ONLY = ["elias", "garrett", "harry", "margaliet", "mohamad", "polanco"];
 
   // Common alternate spellings guests type, mapped to the spelling on
   // the list (e.g. "Lauriane" with one n still finds Laurianne).

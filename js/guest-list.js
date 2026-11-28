@@ -18,7 +18,9 @@
     ["Barry Edelman", "Ruthie Edelman"],
     ["Benjy Winkler"],
     ["Brett Bacho", "Lotte Bacho"],
+    ["Brian Cadwallader"],
     ["Brian Murphy"],
+    ["Britiney Cork"],
     ["Chaya Mushka"],
     ["Chen Batach"],
     ["Chen Dolev"],
@@ -70,6 +72,7 @@
     ["Mor Cohen"],
     ["Moran Moryosef"],
     ["Nadav Davidson"],
+    ["Nic George"],
     ["Nick Ziugzda", "Gabby Ziugzda"],
     ["Niklas Vaittinen", "Isabella Vaittinen", "Luca Vaittinen"],
     ["Noah Luvyud"],
@@ -121,7 +124,10 @@
 
   // Common alternate spellings guests type, mapped to the spelling on
   // the list (e.g. "Lauriane" with one n still finds Laurianne).
-  var SPELLING_ALIASES = { lauriane: "laurianne" };
+  var SPELLING_ALIASES = {
+    lauriane: "laurianne",
+    britney: "britiney", brittney: "britiney", brittany: "britiney",
+  };
 
   function normalize(s) {
     return (s || "")

@@ -76,7 +76,7 @@
     ["Nic George"],
     ["Nick Ziugzda", "Gabby Ziugzda"],
     ["Niklas Vaittinen", "Isabella Vaittinen", "Luca Vaittinen"],
-    ["Noah Luvyud"],
+    ["Noa Lavyud"],
     ["Nofar Moryosef"],
     ["Olivia Bacho"],
     ["Ori Gottesmann"],
@@ -128,6 +128,7 @@
   var SPELLING_ALIASES = {
     lauriane: "laurianne",
     britney: "britiney", brittney: "britiney", brittany: "britiney",
+    noah: "noa", luvyud: "lavyud",
   };
 
   function normalize(s) {

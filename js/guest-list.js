@@ -75,6 +75,7 @@
     ["Nadav Davidson"],
     ["Nic George"],
     ["Nick Ziugzda", "Gabby Ziugzda"],
+    ["Nicolas"],
     ["Niklas Vaittinen", "Isabella Vaittinen", "Luca Vaittinen"],
     ["Noa Lavyud"],
     ["Nofar Moryosef"],
@@ -121,7 +122,7 @@
   // First names that match regardless of whatever last name is typed —
   // either because no last name is on file for them, or (margaliet) the
   // last name on file is unusual/hard to spell and shouldn't block her.
-  var FIRST_NAME_ONLY = ["elias", "garrett", "harry", "margaliet", "mohamad", "polanco"];
+  var FIRST_NAME_ONLY = ["elias", "garrett", "harry", "margaliet", "mohamad", "nicolas", "polanco"];
 
   // Common alternate spellings guests type, mapped to the spelling on
   // the list (e.g. "Lauriane" with one n still finds Laurianne).
@@ -129,6 +130,7 @@
     lauriane: "laurianne",
     britney: "britiney", brittney: "britiney", brittany: "britiney",
     noah: "noa", luvyud: "lavyud",
+    nicholas: "nicolas",
   };
 
   function normalize(s) {

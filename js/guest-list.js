@@ -54,6 +54,7 @@
     ["Jeffrey Mamroud"],
     ["Joe Chiapetta", "Allee Chiapetta"],
     ["Jordan Mamroud"],
+    ["Jose Gomez"],
     ["Josh Edelman"],
     ["Josh Mamroud", "Michal Mamroud"],
     ["Karlee Owsiak", "Miguel Pierra"],
@@ -135,6 +136,8 @@
 
   function normalize(s) {
     return (s || "")
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "") // é -> e, ó -> o
       .toLowerCase()
       .replace(/[^a-z0-9 ]/g, "")
       .replace(/\s+/g, " ")

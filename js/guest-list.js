@@ -111,6 +111,7 @@
     ["Shoshi Moryosef"],
     ["Sima Mamroud"],
     ["Tal Dadon"],
+    ["Tal Gottesmann"],
     ["Teddy Schur"],
     ["Tristan Buck", "Madison Buck"],
     ["Tzvika Zisk"],

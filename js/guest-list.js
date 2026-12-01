@@ -16,6 +16,7 @@
     ["Anna Kleinstchen"],
     ["Avi Mamroud", "Becky Mamroud"],
     ["Barry Edelman", "Ruthie Edelman"],
+    ["Bella Krenzel"],
     ["Benjy Winkler"],
     ["Brett Bacho", "Lotte Bacho"],
     ["Brian Cadwallader"],

@@ -66,6 +66,7 @@
     ["Liam Krausz"],
     ["Liron Fatal"],
     ["Luke Bacho"],
+    ["Maor"],
     ["Margaliet Themans-loss"],
     ["Matt Bourn"],
     ["Maureen Kiley"],
@@ -124,7 +125,7 @@
   // First names that match regardless of whatever last name is typed —
   // either because no last name is on file for them, or (margaliet) the
   // last name on file is unusual/hard to spell and shouldn't block her.
-  var FIRST_NAME_ONLY = ["elias", "garrett", "harry", "margaliet", "mohamad", "nicolas", "polanco"];
+  var FIRST_NAME_ONLY = ["elias", "garrett", "harry", "maor", "margaliet", "mohamad", "nicolas", "polanco"];
 
   // Common alternate spellings guests type, mapped to the spelling on
   // the list (e.g. "Lauriane" with one n still finds Laurianne).
